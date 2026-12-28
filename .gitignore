@@ -1,26 +1,24 @@
 .DS_Store
-node_modules
-/dist
+node_modules/
+dist/
 
-
-# local env files
+# Local env files (copy .env.example to .env)
+.env
 .env.local
 .env.*.local
+*.local
+
+# Data of a local run without DB_PATH
+data/
 
 # Log files
 npm-debug.log*
-yarn-debug.log*
-yarn-error.log*
-pnpm-debug.log*
 
 # Editor directories and files
 .idea
 .vscode
 *.suo
-*.ntvs*
-*.njsproj
-*.sln
 *.sw?
 
-# per-app SQLite database of the docstore backend (server/)
-/data
+# Local Claude Code permissions, per machine
+.claude/settings.local.json
