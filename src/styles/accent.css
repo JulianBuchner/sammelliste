@@ -1,0 +1,21 @@
+/*
+ * Standard accent of this app, written by `npm run accent` from #4d8dff. An own colour from the
+ * settings overrides it (src/lib/accent.ts). src/styles/tokens.spec.ts checks the contrast.
+ * The tones for light are set by hand, the calculated ones were dull.
+ */
+
+:root {
+  --accent: #4d8dff;
+  /* Text and icons ON the accent. */
+  --on-accent: #0c1526;
+  /* The accent as text. */
+  --accent-ink: #629bff;
+  /* Active heart on a picture, in both themes the tone of the dark one. */
+  --glass-accent: #4d8dff;
+}
+
+[data-theme='light'] {
+  --accent: #2563eb;
+  --on-accent: #ffffff;
+  --accent-ink: #1d4ed8;
+}
